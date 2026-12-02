@@ -65,7 +65,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/bauermaximilian/Vistava
-        commit: d7ffbe470cc8767a8a7a26e6c8e6d41090b79184
+        commit: 8de665eb8bc88810c95038fcc49b96ca7e1967ee
         dest: main
       - npm-sources.json
       - nuget-sources.json
