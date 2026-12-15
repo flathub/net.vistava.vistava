@@ -8,6 +8,13 @@
     },
     {
         "type": "file",
+        "url": "https://api.nuget.org/v3-flatcontainer/htmlagilitypack/1.13.1/htmlagilitypack.1.13.1.nupkg",
+        "sha512": "d474df1608a2ffe54d8b7629ab0a46391eb420b277e21dfcecf2e267030704fe0491fb5e4331cdda4bb82b582f4069b3af623f7f5ad32a6668a3632eb28b840a",
+        "dest": "nuget-sources",
+        "dest-filename": "htmlagilitypack.1.13.1.nupkg"
+    },
+    {
+        "type": "file",
         "url": "https://api.nuget.org/v3-flatcontainer/instances/3.0.1/instances.3.0.1.nupkg",
         "sha512": "6ea84ed960a3f69de1417876c413be1a8f77c1d6cd5bc1bfce10869150061c1ad609cbbd816565e662d4681d8947ac5e0faf12fd3732218916842696a157aebb",
         "dest": "nuget-sources",
